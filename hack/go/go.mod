@@ -11,7 +11,7 @@ require (
 	github.com/goccy/go-yaml v1.19.2
 	github.com/google/go-github/v93 v93.0.0
 	github.com/sigstore/sigstore-go v1.4.1
-	github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8
+	github.com/sourcegraph/conc v0.3.1-0.20261112113002-ace0614735f5
 	go.uber.org/multierr v1.11.0
 	golang.org/x/sync v0.25.0
 )
