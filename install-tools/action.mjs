@@ -19516,29 +19516,29 @@ var toolbox_default = {
 		"postInstall": ["kind", "version"]
 	},
 	kubectl: {
-		"version": "1.37.2",
-		"released": "2026-10-27T12:01:04Z",
-		"updated": "2026-11-02T06:34:44Z",
+		"version": "1.37.3",
+		"released": "2026-11-25T10:39:40Z",
+		"updated": "2026-11-30T13:55:19Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://dl.k8s.io/release/v1.37.2/bin/darwin/arm64/kubectl",
+				"url": "https://dl.k8s.io/release/v1.37.3/bin/darwin/arm64/kubectl",
 				"digests": {
-					"asset": "sha256:55701af0d51815ee335f240e48acf0959c3c23017ed3fa816e880c4a92bae581",
-					"binary": "sha256:55701af0d51815ee335f240e48acf0959c3c23017ed3fa816e880c4a92bae581"
+					"asset": "sha256:7ac1234e7731e902e5ab2153e2ed29bbe7abddd7b0be5ffd94afb7df47da8f27",
+					"binary": "sha256:7ac1234e7731e902e5ab2153e2ed29bbe7abddd7b0be5ffd94afb7df47da8f27"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://dl.k8s.io/release/v1.37.2/bin/linux/arm64/kubectl",
+				"url": "https://dl.k8s.io/release/v1.37.3/bin/linux/arm64/kubectl",
 				"digests": {
-					"asset": "sha256:fcc16f63186659d9722014b7e02d5fdd2d4e669cb8c0ab66365d7d3b8ba03509",
-					"binary": "sha256:fcc16f63186659d9722014b7e02d5fdd2d4e669cb8c0ab66365d7d3b8ba03509"
+					"asset": "sha256:da160b41491cc5c5e575d78bb665810fb900f70fad666d834094b24ec56d304f",
+					"binary": "sha256:da160b41491cc5c5e575d78bb665810fb900f70fad666d834094b24ec56d304f"
 				}
 			},
 			"linux/x64": {
-				"url": "https://dl.k8s.io/release/v1.37.2/bin/linux/amd64/kubectl",
+				"url": "https://dl.k8s.io/release/v1.37.3/bin/linux/amd64/kubectl",
 				"digests": {
-					"asset": "sha256:c04487523e7aa7d1493f7808174c899db93d7a9cf57531420cd76b9bd415f8f4",
-					"binary": "sha256:c04487523e7aa7d1493f7808174c899db93d7a9cf57531420cd76b9bd415f8f4"
+					"asset": "sha256:9a1b55af2795b25dd288dbef62387db9b5530087ab918d28c6ad067f2e3cb07c",
+					"binary": "sha256:9a1b55af2795b25dd288dbef62387db9b5530087ab918d28c6ad067f2e3cb07c"
 				}
 			}
 		},
