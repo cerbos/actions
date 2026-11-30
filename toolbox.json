@@ -102,32 +102,32 @@
     ]
   },
   "flipt": {
-    "version": "1.62.0",
-    "released": "2026-10-23T23:14:29Z",
-    "updated": "2026-11-02T06:34:44Z",
+    "version": "1.62.1",
+    "released": "2026-11-18T12:53:07Z",
+    "updated": "2026-11-30T08:14:41Z",
     "downloads": {
       "darwin/arm64": {
-        "url": "https://github.com/flipt-io/flipt/releases/download/v1.62.0/flipt_darwin_arm64.tar.gz",
+        "url": "https://github.com/flipt-io/flipt/releases/download/v1.62.1/flipt_darwin_arm64.tar.gz",
         "extract": "flipt",
         "digests": {
-          "asset": "sha256:b2423d2c600dfaa3deaafc65b7ca235106a6af1941efbeb858270fee4445f766",
-          "binary": "sha256:7da8015f80a7133a59ff1fddaf8d78514d235accb5a4c594d96f89079500224f"
+          "asset": "sha256:eb4a717d41ed31a9cca065f39dd1e686147a80b6e10f86cba3186f8c082113f0",
+          "binary": "sha256:c602520e3af059fb6e95a76f06787f549204011357053fadf36c43c3504da306"
         }
       },
       "linux/arm64": {
-        "url": "https://github.com/flipt-io/flipt/releases/download/v1.62.0/flipt_linux_arm64.tar.gz",
+        "url": "https://github.com/flipt-io/flipt/releases/download/v1.62.1/flipt_linux_arm64.tar.gz",
         "extract": "flipt",
         "digests": {
-          "asset": "sha256:92b3fbd909098b30cd17cb0f987459ddb5ed7acf4ed2acfc1a73878af9fabe43",
-          "binary": "sha256:fae55074ea2fc971cc11564153bd3e73e1fb04c6c08dd73feea189e787761e77"
+          "asset": "sha256:abca9efc9eef547b49dcf48fd9bf6b700ccb641ff2c151ec34cc141dd2a27998",
+          "binary": "sha256:756f9cb7316482077908e692433e205920c1d6939164c468d47e0aca11f22eb4"
         }
       },
       "linux/x64": {
-        "url": "https://github.com/flipt-io/flipt/releases/download/v1.62.0/flipt_linux_x86_64.tar.gz",
+        "url": "https://github.com/flipt-io/flipt/releases/download/v1.62.1/flipt_linux_x86_64.tar.gz",
         "extract": "flipt",
         "digests": {
-          "asset": "sha256:fbea0403e9bc7d55ddb8f18e8c76c22c37d0a485bdf2385e677501f24cfd8f41",
-          "binary": "sha256:cf9c558f7df934522e8b5105283de0f3b1bf904c4bf5496ab180d19371aa6c1c"
+          "asset": "sha256:9db863eacf2b7f15bec3b71d724bbf193e130f79477767d10b84b9ea75d0cf65",
+          "binary": "sha256:a28c7362df6923757412404fb84f302c52efba5275b8e6a646b8d060eb1f91fb"
         }
       }
     },
@@ -207,32 +207,32 @@
     ]
   },
   "goreleaser": {
-    "version": "2.20.2",
-    "released": "2026-11-12T13:13:11Z",
-    "updated": "2026-11-23T06:24:03Z",
+    "version": "2.20.3",
+    "released": "2026-11-20T03:52:42Z",
+    "updated": "2026-11-30T08:14:44Z",
     "downloads": {
       "darwin/arm64": {
-        "url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.2/goreleaser_Darwin_arm64.tar.gz",
+        "url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_Darwin_arm64.tar.gz",
         "extract": "goreleaser",
         "digests": {
-          "asset": "sha256:4e68482f6bbdb2d3ce7f835be50a4eb7287ee999cefc563c49c5f42ad3778c78",
-          "binary": "sha256:e96c6b05ef9fe272deba4a9b9c81b40051682b87e59bd3e6ab89303b5c546f51"
+          "asset": "sha256:c1423474ab35ab6d7669d87d403dc9ddebf6013a11d3de7309ba840765a19af1",
+          "binary": "sha256:7289a8cb369aee0f20860517e8dc7041f481784fc459617a4d88d9ed055cd67b"
         }
       },
       "linux/arm64": {
-        "url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.2/goreleaser_Linux_arm64.tar.gz",
+        "url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_Linux_arm64.tar.gz",
         "extract": "goreleaser",
         "digests": {
-          "asset": "sha256:f0fa989c3531348e8f975aac647eb187a09046f8a34c54e0b79bed66c84b7f96",
-          "binary": "sha256:789daf81782bf92a5f3b7c34ef3d023a2fb9953b56984acd29f4f8de12718f20"
+          "asset": "sha256:cfce0afc7bcc14447df211cc10c0012cfc395646070bcf23e840b16cbce6d204",
+          "binary": "sha256:78d3f69304b335340c8333df3ec2d15054397a83fdfe8fbf73a0d2b0d6eeda0b"
         }
       },
       "linux/x64": {
-        "url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.2/goreleaser_Linux_x86_64.tar.gz",
+        "url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_Linux_x86_64.tar.gz",
         "extract": "goreleaser",
         "digests": {
-          "asset": "sha256:f3d24969a7389a46613875711d15a96d8f6ef1553d84c6ace09d69ac1e7d44c0",
-          "binary": "sha256:afeb44fbb52d3f0fc932f29770b34cada377acc9c4c0c353067ccdd2affd4fcd"
+          "asset": "sha256:a36d5d7d07a5e538e052cef2a9f93f1cd4af493cf5a3712b9177c1ebe360f0e7",
+          "binary": "sha256:d124b61b79baf6d7e2727bb018e7115c045c076df82c13795bb19f9ace4b612d"
         }
       }
     },
@@ -242,32 +242,32 @@
     ]
   },
   "grype": {
-    "version": "0.122.0",
-    "released": "2026-11-16T20:36:21Z",
-    "updated": "2026-11-23T06:23:57Z",
+    "version": "0.122.1",
+    "released": "2026-11-18T14:07:03Z",
+    "updated": "2026-11-30T08:14:44Z",
     "downloads": {
       "darwin/arm64": {
-        "url": "https://github.com/anchore/grype/releases/download/v0.122.0/grype_0.122.0_darwin_arm64.tar.gz",
+        "url": "https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_darwin_arm64.tar.gz",
         "extract": "grype",
         "digests": {
-          "asset": "sha256:ca8907493c82181b0ceb6fe782ebdcb98b30dcd477319aaad7be89aa7590461b",
-          "binary": "sha256:29fd366cfe8ff9f1b978683c5994bbc33bf190e36ea3477f103177501512ea77"
+          "asset": "sha256:8bbb3c01695d1e954875cf9f7403c5d3cdb652caf763867955fad520e3cd6c00",
+          "binary": "sha256:df8effdd7d4069cfd8762516aa37ddc9e5bf026469f4f509daae2ef730c517f1"
         }
       },
       "linux/arm64": {
-        "url": "https://github.com/anchore/grype/releases/download/v0.122.0/grype_0.122.0_linux_arm64.tar.gz",
+        "url": "https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_arm64.tar.gz",
         "extract": "grype",
         "digests": {
-          "asset": "sha256:7ebb44a7e69f8ca2491040e140a802117b2bf3ca8360d3856b3e0b9fe79962c4",
-          "binary": "sha256:d62f4e8342bec6b5c0ed5fc8f611de1d41fbc6b1cc4ab852ec279ea87611c4c7"
+          "asset": "sha256:819e5be3d9516432fedb7b6b56df7306c3a16607606dfc05826eefbb00e471da",
+          "binary": "sha256:bd313717cfe7fa6807fed57942b661b02aa1709c77faaf3079a9b217b3a3d98c"
         }
       },
       "linux/x64": {
-        "url": "https://github.com/anchore/grype/releases/download/v0.122.0/grype_0.122.0_linux_amd64.tar.gz",
+        "url": "https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_amd64.tar.gz",
         "extract": "grype",
         "digests": {
-          "asset": "sha256:e697e6f7224637df87e267e4318cc027feae99a8e1b80280241d32b9ee5d4920",
-          "binary": "sha256:a9f39bf31dbe7b863dc458aade4cb94c10f672921ff2393c0d018101e023e42c"
+          "asset": "sha256:f1ba7e2917ee1395618de20a98da0aa7c0fb1788927797651047c50502a37538",
+          "binary": "sha256:322a7839c1c9f6c1b6ac0aa6b61a7d94139b7f24780b82a05b63caab56d4286b"
         }
       }
     },
@@ -312,32 +312,32 @@
     ]
   },
   "helmfile": {
-    "version": "1.8.4",
-    "released": "2026-11-13T01:16:23Z",
-    "updated": "2026-11-23T06:23:57Z",
+    "version": "1.8.5",
+    "released": "2026-11-21T01:41:00Z",
+    "updated": "2026-11-30T08:14:42Z",
     "downloads": {
       "darwin/arm64": {
-        "url": "https://github.com/helmfile/helmfile/releases/download/v1.8.4/helmfile_1.8.4_darwin_arm64.tar.gz",
+        "url": "https://github.com/helmfile/helmfile/releases/download/v1.8.5/helmfile_1.8.5_darwin_arm64.tar.gz",
         "extract": "helmfile",
         "digests": {
-          "asset": "sha256:61e7fa5401269785d6ee7bc1eac21e614371c00c705fda6e2e9f9d02c0fbc7b3",
-          "binary": "sha256:44533baa252f6cd95356a57849031b15cd37f2042d5a22806de6393a73c895c2"
+          "asset": "sha256:aa8c5e0c0ebb331e5a3eacbe3ee4bacd45f8a0c6ef361a79dea23b7bf4c4a76f",
+          "binary": "sha256:3f2efaaca868fd9c05ddc93b2a7191f2c4101ee12e056bf01c580fe76819e3a3"
         }
       },
       "linux/arm64": {
-        "url": "https://github.com/helmfile/helmfile/releases/download/v1.8.4/helmfile_1.8.4_linux_arm64.tar.gz",
+        "url": "https://github.com/helmfile/helmfile/releases/download/v1.8.5/helmfile_1.8.5_linux_arm64.tar.gz",
         "extract": "helmfile",
         "digests": {
-          "asset": "sha256:96f898a9faf236e06c5e65bf39a7f4ca727f5e911be1b28e2c2f80adabc132ed",
-          "binary": "sha256:de0581fcbd5c04edad004a00d3e0437eab6e8db3c50b2b7e589a2e0dcf753f33"
+          "asset": "sha256:023b28a0630b60b392407f107b336502d11fec7e901dc631cfff7d2cc86a80c2",
+          "binary": "sha256:c9fe9215b3f9812693380c78b4b9d1ea9a7cd4118ef03a2019f24d93a5c65694"
         }
       },
       "linux/x64": {
-        "url": "https://github.com/helmfile/helmfile/releases/download/v1.8.4/helmfile_1.8.4_linux_amd64.tar.gz",
+        "url": "https://github.com/helmfile/helmfile/releases/download/v1.8.5/helmfile_1.8.5_linux_amd64.tar.gz",
         "extract": "helmfile",
         "digests": {
-          "asset": "sha256:1f19ced8adb0cdf2350e94ca598cf64e390d8c21d0d9b4bdc1c9f246d4591c9d",
-          "binary": "sha256:7bf165e7948dd7dc4480e6a39d9841e4d588345cdbbbd18c7fb518c2fb03a2a8"
+          "asset": "sha256:e10344a4e6121689265c8fbe8ce96977b4722a9f953db862014a08b99938c333",
+          "binary": "sha256:953604c778d3b93f83187ff5064279b0ade68ecd1f5a227e63ac54138a4bd7d9"
         }
       }
     },
@@ -721,29 +721,29 @@
     ]
   },
   "telepresence": {
-    "version": "2.33.1",
-    "released": "2026-11-15T19:35:45Z",
-    "updated": "2026-11-23T06:23:56Z",
+    "version": "2.34.0",
+    "released": "2026-11-25T02:47:07Z",
+    "updated": "2026-11-30T08:14:39Z",
     "downloads": {
       "darwin/arm64": {
-        "url": "https://github.com/telepresenceio/telepresence/releases/download/v2.33.1/telepresence-darwin-arm64",
+        "url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-darwin-arm64",
         "digests": {
-          "asset": "sha256:ccb6c0f4361931bbed51fbd75e6304e3de4a9a1620c491fca1950b776463b766",
-          "binary": "sha256:ccb6c0f4361931bbed51fbd75e6304e3de4a9a1620c491fca1950b776463b766"
+          "asset": "sha256:088556778ae0b30ed0a8e5823f8975099183eb58c30394b268480cd6cbfc52d6",
+          "binary": "sha256:088556778ae0b30ed0a8e5823f8975099183eb58c30394b268480cd6cbfc52d6"
         }
       },
       "linux/arm64": {
-        "url": "https://github.com/telepresenceio/telepresence/releases/download/v2.33.1/telepresence-linux-arm64",
+        "url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-linux-arm64",
         "digests": {
-          "asset": "sha256:31c2063df488ecd135b3ec24be60635d50ea9640ecfea104e4f6d68ee7ca6e7f",
-          "binary": "sha256:31c2063df488ecd135b3ec24be60635d50ea9640ecfea104e4f6d68ee7ca6e7f"
+          "asset": "sha256:cef2e1232ab71be9d81898984bc48b3da8c332975568ed7bf6d368098f302c42",
+          "binary": "sha256:cef2e1232ab71be9d81898984bc48b3da8c332975568ed7bf6d368098f302c42"
         }
       },
       "linux/x64": {
-        "url": "https://github.com/telepresenceio/telepresence/releases/download/v2.33.1/telepresence-linux-amd64",
+        "url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-linux-amd64",
         "digests": {
-          "asset": "sha256:daf1fbb7499d0e6b34730759504b13fc4170ff1ddcd50d3fa8f17c6c11b3a7bc",
-          "binary": "sha256:daf1fbb7499d0e6b34730759504b13fc4170ff1ddcd50d3fa8f17c6c11b3a7bc"
+          "asset": "sha256:d916000a78772fe0fa097c34b8f1f97c796e3d0a628b4d7bc1192c1dc1a72f21",
+          "binary": "sha256:d916000a78772fe0fa097c34b8f1f97c796e3d0a628b4d7bc1192c1dc1a72f21"
         }
       }
     },
