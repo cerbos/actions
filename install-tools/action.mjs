@@ -19423,32 +19423,32 @@ var toolbox_default = {
 		"postInstall": ["helm", "version"]
 	},
 	helmfile: {
-		"version": "1.8.5",
-		"released": "2026-11-21T01:41:00Z",
-		"updated": "2026-11-30T08:14:42Z",
+		"version": "1.8.6",
+		"released": "2026-11-28T03:54:43Z",
+		"updated": "2026-12-07T06:39:41Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/helmfile/helmfile/releases/download/v1.8.5/helmfile_1.8.5_darwin_arm64.tar.gz",
+				"url": "https://github.com/helmfile/helmfile/releases/download/v1.8.6/helmfile_1.8.6_darwin_arm64.tar.gz",
 				"extract": "helmfile",
 				"digests": {
-					"asset": "sha256:aa8c5e0c0ebb331e5a3eacbe3ee4bacd45f8a0c6ef361a79dea23b7bf4c4a76f",
-					"binary": "sha256:3f2efaaca868fd9c05ddc93b2a7191f2c4101ee12e056bf01c580fe76819e3a3"
+					"asset": "sha256:1f36688ab92407f2eaf0fdd2f2daeefadc202d62790e56f629c833c794c751e8",
+					"binary": "sha256:670ffa06c3ab9aacbb11a00e6557efc3229e89ef99e9f4f50b8445cb93faa78c"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/helmfile/helmfile/releases/download/v1.8.5/helmfile_1.8.5_linux_arm64.tar.gz",
+				"url": "https://github.com/helmfile/helmfile/releases/download/v1.8.6/helmfile_1.8.6_linux_arm64.tar.gz",
 				"extract": "helmfile",
 				"digests": {
-					"asset": "sha256:023b28a0630b60b392407f107b336502d11fec7e901dc631cfff7d2cc86a80c2",
-					"binary": "sha256:c9fe9215b3f9812693380c78b4b9d1ea9a7cd4118ef03a2019f24d93a5c65694"
+					"asset": "sha256:99badd01aeff4e0478e925f2d10c3307a4e9ce0630033c4a77629bdcaf27760d",
+					"binary": "sha256:d7e0bfd6fe54fd88d38717ed7e0e02b7cfb77ae7178a4529b6312223ce0164b5"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/helmfile/helmfile/releases/download/v1.8.5/helmfile_1.8.5_linux_amd64.tar.gz",
+				"url": "https://github.com/helmfile/helmfile/releases/download/v1.8.6/helmfile_1.8.6_linux_amd64.tar.gz",
 				"extract": "helmfile",
 				"digests": {
-					"asset": "sha256:e10344a4e6121689265c8fbe8ce96977b4722a9f953db862014a08b99938c333",
-					"binary": "sha256:953604c778d3b93f83187ff5064279b0ade68ecd1f5a227e63ac54138a4bd7d9"
+					"asset": "sha256:2018c1c2a9a5f113f298565ad65199bde2a9c8f9b417a5237d998e55a8fd157b",
+					"binary": "sha256:692a1ccdfc7511eb9eec291836d3ebfc1e1045bb1752f1390e55507312cb72c9"
 				}
 			}
 		},
@@ -19799,29 +19799,29 @@ var toolbox_default = {
 		"postInstall": ["syft", "--version"]
 	},
 	telepresence: {
-		"version": "2.34.0",
-		"released": "2026-11-25T02:47:07Z",
-		"updated": "2026-11-30T08:14:39Z",
+		"version": "2.34.1",
+		"released": "2026-12-01T20:52:44Z",
+		"updated": "2026-12-07T06:39:40Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-darwin-arm64",
+				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-darwin-arm64",
 				"digests": {
-					"asset": "sha256:088556778ae0b30ed0a8e5823f8975099183eb58c30394b268480cd6cbfc52d6",
-					"binary": "sha256:088556778ae0b30ed0a8e5823f8975099183eb58c30394b268480cd6cbfc52d6"
+					"asset": "sha256:d5c1c22065d7ea189b3d2b4016aeea5f6a45daa597672c4708e31bb415b06933",
+					"binary": "sha256:d5c1c22065d7ea189b3d2b4016aeea5f6a45daa597672c4708e31bb415b06933"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-linux-arm64",
+				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-arm64",
 				"digests": {
-					"asset": "sha256:cef2e1232ab71be9d81898984bc48b3da8c332975568ed7bf6d368098f302c42",
-					"binary": "sha256:cef2e1232ab71be9d81898984bc48b3da8c332975568ed7bf6d368098f302c42"
+					"asset": "sha256:54462fde066cff7faaeb14c170a18a82210cd7763baab044ed7ad0c6f5b0455c",
+					"binary": "sha256:54462fde066cff7faaeb14c170a18a82210cd7763baab044ed7ad0c6f5b0455c"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-linux-amd64",
+				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-amd64",
 				"digests": {
-					"asset": "sha256:d916000a78772fe0fa097c34b8f1f97c796e3d0a628b4d7bc1192c1dc1a72f21",
-					"binary": "sha256:d916000a78772fe0fa097c34b8f1f97c796e3d0a628b4d7bc1192c1dc1a72f21"
+					"asset": "sha256:e5b893bda2387a654e0658400483744b064e3bdd80d8053ca6034511945a3868",
+					"binary": "sha256:e5b893bda2387a654e0658400483744b064e3bdd80d8053ca6034511945a3868"
 				}
 			}
 		},
@@ -19860,32 +19860,32 @@ var toolbox_default = {
 		"postInstall": ["terraform", "version"]
 	},
 	vals: {
-		"version": "0.51.1",
-		"released": "2026-11-14T01:36:57Z",
-		"updated": "2026-11-23T06:23:57Z",
+		"version": "0.52.0",
+		"released": "2026-12-02T00:26:50Z",
+		"updated": "2026-12-07T06:39:41Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/helmfile/vals/releases/download/v0.51.1/vals_0.51.1_darwin_arm64.tar.gz",
+				"url": "https://github.com/helmfile/vals/releases/download/v0.52.0/vals_0.52.0_darwin_arm64.tar.gz",
 				"extract": "vals",
 				"digests": {
-					"asset": "sha256:38a4af1d38057cce8f98d137fed67bd17afc95461ed0f3dc18dc5f60bd50cea8",
-					"binary": "sha256:751db75921cde551c9658b72d471cada75aabd7bae38486db7e14164859fb8b4"
+					"asset": "sha256:64ab31b3c59290431006500aa36f5a0cb458cf3b82858cc9f0e68db42c7a1cae",
+					"binary": "sha256:c4405f4542188f2f0c810e4b78ba78b297ea28cee4f1d2b203f42267c4aa5324"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/helmfile/vals/releases/download/v0.51.1/vals_0.51.1_linux_arm64.tar.gz",
+				"url": "https://github.com/helmfile/vals/releases/download/v0.52.0/vals_0.52.0_linux_arm64.tar.gz",
 				"extract": "vals",
 				"digests": {
-					"asset": "sha256:a61ca3407ec60dde9ea61442addb5c99a46f1925f0b35e295da05da94ce191b6",
-					"binary": "sha256:d919beae4099faecc9eb7f2fca37e9022f9f9b77e4017a91b8fd11a64ea7d32d"
+					"asset": "sha256:cc64861d437a070559df14d089e5fc81000934c574dabb74fcaffb077fdf6bdd",
+					"binary": "sha256:d44648fc890c695037635296647306e3786979a55a3aef28a844c5c87ccd4ebc"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/helmfile/vals/releases/download/v0.51.1/vals_0.51.1_linux_amd64.tar.gz",
+				"url": "https://github.com/helmfile/vals/releases/download/v0.52.0/vals_0.52.0_linux_amd64.tar.gz",
 				"extract": "vals",
 				"digests": {
-					"asset": "sha256:2f6ca3eb403ce35647c0ca9bca9b2b3535197b28f82d3a1919b2ccc4218a9c03",
-					"binary": "sha256:be172886ef8793e1872c8d13490600fd840057b5d77b0b9b0dcb81eaeb2a2292"
+					"asset": "sha256:43ad63875a598a4a3ecb1b3eec6d1cda994a966e665f12ffb6a8bb39df390ee2",
+					"binary": "sha256:a9b9ecbead5b9150abb0a4f2e1bf515d11c27df87c23ebdfcca8c049a6b853b6"
 				}
 			}
 		},
