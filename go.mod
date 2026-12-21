@@ -2,14 +2,14 @@ module github.com/cerbos/actions
 
 go 1.26.7
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/google/renameio/v2 v2.0.2
 	github.com/lmittmann/tint v1.2.1
 	github.com/sourcegraph/conc v0.3.1-0.20261112113002-ace0614735f5
 	go.uber.org/multierr v1.11.0
-	golang.org/x/mod v0.43.0
+	golang.org/x/mod v0.44.0
 )
 
 require github.com/stretchr/testify v1.12.1 // indirect
