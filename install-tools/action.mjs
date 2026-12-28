@@ -19172,29 +19172,29 @@ var toolbox_default = {
 		"postInstall": ["actionlint", "--version"]
 	},
 	buf: {
-		"version": "1.75.0",
-		"released": "2026-10-21T23:42:22Z",
-		"updated": "2026-11-02T06:34:44Z",
+		"version": "1.76.0",
+		"released": "2026-12-03T17:42:07Z",
+		"updated": "2026-12-28T08:12:38Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Darwin-arm64",
+				"url": "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Darwin-arm64",
 				"digests": {
-					"asset": "sha256:f71b009ebd8530b12fd85b060c6c245e15d6e5110ccc8da48d8b6fa71e59330b",
-					"binary": "sha256:f71b009ebd8530b12fd85b060c6c245e15d6e5110ccc8da48d8b6fa71e59330b"
+					"asset": "sha256:e911a56bc976944429e4435e754a7bcd2431354e797be622eeed891611f2664c",
+					"binary": "sha256:e911a56bc976944429e4435e754a7bcd2431354e797be622eeed891611f2664c"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Linux-aarch64",
+				"url": "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Linux-aarch64",
 				"digests": {
-					"asset": "sha256:00eb190aa82df17f393e05b04889cc60a0b13b3259d336e21a87d5f23ab4fd26",
-					"binary": "sha256:00eb190aa82df17f393e05b04889cc60a0b13b3259d336e21a87d5f23ab4fd26"
+					"asset": "sha256:fdb1d5ab6aedbc5b87974e6266ac45c34335fc68675682809871185d0df8ed49",
+					"binary": "sha256:fdb1d5ab6aedbc5b87974e6266ac45c34335fc68675682809871185d0df8ed49"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/bufbuild/buf/releases/download/v1.75.0/buf-Linux-x86_64",
+				"url": "https://github.com/bufbuild/buf/releases/download/v1.76.0/buf-Linux-x86_64",
 				"digests": {
-					"asset": "sha256:fad1e38d6909bbb583a4da81d8c02a01046e2cd663bde7e337dd24277393764b",
-					"binary": "sha256:fad1e38d6909bbb583a4da81d8c02a01046e2cd663bde7e337dd24277393764b"
+					"asset": "sha256:a5207dc47826c273d84ce310b803e802c44d5de7d00e999ab3f240905696a0b8",
+					"binary": "sha256:a5207dc47826c273d84ce310b803e802c44d5de7d00e999ab3f240905696a0b8"
 				}
 			}
 		},
@@ -19233,32 +19233,32 @@ var toolbox_default = {
 		"postInstall": ["crane", "version"]
 	},
 	flipt: {
-		"version": "1.62.1",
-		"released": "2026-11-18T12:53:07Z",
-		"updated": "2026-11-30T08:14:41Z",
+		"version": "1.62.2",
+		"released": "2026-12-19T15:17:24Z",
+		"updated": "2026-12-28T08:12:36Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/flipt-io/flipt/releases/download/v1.62.1/flipt_darwin_arm64.tar.gz",
+				"url": "https://github.com/flipt-io/flipt/releases/download/v1.62.2/flipt_darwin_arm64.tar.gz",
 				"extract": "flipt",
 				"digests": {
-					"asset": "sha256:eb4a717d41ed31a9cca065f39dd1e686147a80b6e10f86cba3186f8c082113f0",
-					"binary": "sha256:c602520e3af059fb6e95a76f06787f549204011357053fadf36c43c3504da306"
+					"asset": "sha256:9d98068c9924e700fbbd90233e14f349acba96a2d85def6f179e589e5e18e75d",
+					"binary": "sha256:69dcad837875d8a870c0b43a8800b5a074624b8c592efa99c79d43cc0b203050"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/flipt-io/flipt/releases/download/v1.62.1/flipt_linux_arm64.tar.gz",
+				"url": "https://github.com/flipt-io/flipt/releases/download/v1.62.2/flipt_linux_arm64.tar.gz",
 				"extract": "flipt",
 				"digests": {
-					"asset": "sha256:abca9efc9eef547b49dcf48fd9bf6b700ccb641ff2c151ec34cc141dd2a27998",
-					"binary": "sha256:756f9cb7316482077908e692433e205920c1d6939164c468d47e0aca11f22eb4"
+					"asset": "sha256:2f7db0ddd67576704c464d45f6f7c46b93831452f0c0dfe12c85d8c408dd12bd",
+					"binary": "sha256:882061500e880ad1982a22eb0ad3ce32af9a373439b3d3c186361e96d7f09c3b"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/flipt-io/flipt/releases/download/v1.62.1/flipt_linux_x86_64.tar.gz",
+				"url": "https://github.com/flipt-io/flipt/releases/download/v1.62.2/flipt_linux_x86_64.tar.gz",
 				"extract": "flipt",
 				"digests": {
-					"asset": "sha256:9db863eacf2b7f15bec3b71d724bbf193e130f79477767d10b84b9ea75d0cf65",
-					"binary": "sha256:a28c7362df6923757412404fb84f302c52efba5275b8e6a646b8d060eb1f91fb"
+					"asset": "sha256:d86c8e62271244fc959fafdd109641edabfeb0005f5bc4ecef8518d5798c3346",
+					"binary": "sha256:e991e6ae93352e66ab61e238567ef6d980094e7cb8654c8109a73622a86ed039"
 				}
 			}
 		},
@@ -19297,192 +19297,192 @@ var toolbox_default = {
 		"postInstall": ["ghz", "--version"]
 	},
 	"golangci-lint": {
-		"version": "2.15.0",
-		"released": "2026-10-16T10:59:49Z",
-		"updated": "2026-10-26T06:55:37Z",
+		"version": "2.16.0",
+		"released": "2026-12-09T12:07:26Z",
+		"updated": "2026-12-28T08:12:36Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-darwin-arm64.tar.gz",
-				"extract": "golangci-lint-2.15.0-darwin-arm64/golangci-lint",
+				"url": "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-darwin-arm64.tar.gz",
+				"extract": "golangci-lint-2.16.0-darwin-arm64/golangci-lint",
 				"digests": {
-					"asset": "sha256:d1e409481a8ca846c4bc97e781eb5cb1bd5c23353a0b3977a1cbda1b1b6447d5",
-					"binary": "sha256:71b89744ef6dd92dad9026b70489d1ad660da79ef90dfb5aabe995d916bec8a9"
+					"asset": "sha256:8f3104e0d219eab74e020263cc3b7a19f5b8868bbf4778ccce2eaaa86bfe5bcf",
+					"binary": "sha256:aba30098b60b72d4ea7d4567e9116eefb2d4691b85cb5ecd275d13bb37063de9"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-linux-arm64.tar.gz",
-				"extract": "golangci-lint-2.15.0-linux-arm64/golangci-lint",
+				"url": "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-linux-arm64.tar.gz",
+				"extract": "golangci-lint-2.16.0-linux-arm64/golangci-lint",
 				"digests": {
-					"asset": "sha256:b4d8f17068b35ee6060cc2f69a16fb48740d706fbba81661c318649c114a6998",
-					"binary": "sha256:14680d7674eb1fed0405446670e15dcffb74e979ef0dcd41f998c088fd6babfb"
+					"asset": "sha256:528fd13315d32c624407cbd1f8e0193cbb469c3911ff5c998fbc5a40091e1066",
+					"binary": "sha256:9200b1d90cbad0d253cb16afb5496e531e6fcbfc22cc32c107d99a6e1142f14d"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-linux-amd64.tar.gz",
-				"extract": "golangci-lint-2.15.0-linux-amd64/golangci-lint",
+				"url": "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-linux-amd64.tar.gz",
+				"extract": "golangci-lint-2.16.0-linux-amd64/golangci-lint",
 				"digests": {
-					"asset": "sha256:9b7fe6a6bf6334b98decf8d86b11415ea7889afdabdd1959fdce23af2a9ebcea",
-					"binary": "sha256:d9af4564c05beb2f5e130119aec45e5e89d28e5017d558d3ca382659f2427894"
+					"asset": "sha256:9bb2f6f4a1d527a30f4dbf185efcb6435e86578f3bef62eb0a476467ca15e758",
+					"binary": "sha256:604edcaed6c6bcd19557b8d438852be9193526e82aec13bcc27307db7f101aaa"
 				}
 			}
 		},
 		"postInstall": ["golangci-lint", "version"]
 	},
 	goreleaser: {
-		"version": "2.20.3",
-		"released": "2026-11-20T03:52:42Z",
-		"updated": "2026-11-30T08:14:44Z",
+		"version": "2.20.7",
+		"released": "2026-12-22T16:41:31Z",
+		"updated": "2026-12-28T08:12:43Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_Darwin_arm64.tar.gz",
+				"url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Darwin_arm64.tar.gz",
 				"extract": "goreleaser",
 				"digests": {
-					"asset": "sha256:c1423474ab35ab6d7669d87d403dc9ddebf6013a11d3de7309ba840765a19af1",
-					"binary": "sha256:7289a8cb369aee0f20860517e8dc7041f481784fc459617a4d88d9ed055cd67b"
+					"asset": "sha256:30d38311cc19305a727cba6f2ead250202d9e8842b26ff84d73b4a047e0d62fe",
+					"binary": "sha256:1d75a1bc0314228be57ccbd46d18b337648e66869b1d66887823aa3e161e2495"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_Linux_arm64.tar.gz",
+				"url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_arm64.tar.gz",
 				"extract": "goreleaser",
 				"digests": {
-					"asset": "sha256:cfce0afc7bcc14447df211cc10c0012cfc395646070bcf23e840b16cbce6d204",
-					"binary": "sha256:78d3f69304b335340c8333df3ec2d15054397a83fdfe8fbf73a0d2b0d6eeda0b"
+					"asset": "sha256:afd3adc9721a82a754d79bb0f5e9c985dd763e76b08fa055fcca4e3630585672",
+					"binary": "sha256:76ae9d6803fd436f8d5fa54592b3f165391ee54355c0099b3f138384b99d3a34"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.3/goreleaser_Linux_x86_64.tar.gz",
+				"url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_x86_64.tar.gz",
 				"extract": "goreleaser",
 				"digests": {
-					"asset": "sha256:a36d5d7d07a5e538e052cef2a9f93f1cd4af493cf5a3712b9177c1ebe360f0e7",
-					"binary": "sha256:d124b61b79baf6d7e2727bb018e7115c045c076df82c13795bb19f9ace4b612d"
+					"asset": "sha256:64e922d54505a8ac65e01b8d494833092c28310c49f4601a41a9d5bc7cda8553",
+					"binary": "sha256:aa9ff329c453869d0eb011e38400542442aed0d3d5aab4082adf197506a2c7b6"
 				}
 			}
 		},
 		"postInstall": ["goreleaser", "--version"]
 	},
 	grype: {
-		"version": "0.122.1",
-		"released": "2026-11-18T14:07:03Z",
-		"updated": "2026-11-30T08:14:44Z",
+		"version": "0.124.0",
+		"released": "2026-12-17T13:48:56Z",
+		"updated": "2026-12-28T08:12:36Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_darwin_arm64.tar.gz",
+				"url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_darwin_arm64.tar.gz",
 				"extract": "grype",
 				"digests": {
-					"asset": "sha256:8bbb3c01695d1e954875cf9f7403c5d3cdb652caf763867955fad520e3cd6c00",
-					"binary": "sha256:df8effdd7d4069cfd8762516aa37ddc9e5bf026469f4f509daae2ef730c517f1"
+					"asset": "sha256:0b7a3ebc5060c8b5d45c3f888c8d51c7d07b722326618c4bd3b1cfcffc5ed2e8",
+					"binary": "sha256:f2fb53edfb29b781027b92db2d2b9299926d39c04b3dda6f683047dc0f34e388"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_arm64.tar.gz",
+				"url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_arm64.tar.gz",
 				"extract": "grype",
 				"digests": {
-					"asset": "sha256:819e5be3d9516432fedb7b6b56df7306c3a16607606dfc05826eefbb00e471da",
-					"binary": "sha256:bd313717cfe7fa6807fed57942b661b02aa1709c77faaf3079a9b217b3a3d98c"
+					"asset": "sha256:aa47fcf12b17facbb55c7d620ce2eb819e2bc4a2fd3f1b5a67c416532cb5f145",
+					"binary": "sha256:d7777221ffccd20f880e55ff727c246dc60a9c801d9aaefd2f9de223eefe28cc"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/anchore/grype/releases/download/v0.122.1/grype_0.122.1_linux_amd64.tar.gz",
+				"url": "https://github.com/anchore/grype/releases/download/v0.124.0/grype_0.124.0_linux_amd64.tar.gz",
 				"extract": "grype",
 				"digests": {
-					"asset": "sha256:f1ba7e2917ee1395618de20a98da0aa7c0fb1788927797651047c50502a37538",
-					"binary": "sha256:322a7839c1c9f6c1b6ac0aa6b61a7d94139b7f24780b82a05b63caab56d4286b"
+					"asset": "sha256:eac3d7bfde660dcf286c32da3e470e1dd957fe5fe31bf4b32967587b35fb28fe",
+					"binary": "sha256:57c793f2f08a564bee4d7f89744a799e94018e66eb1d9c4d140b39419ddddcc0"
 				}
 			}
 		},
 		"postInstall": ["grype", "--version"]
 	},
 	helm: {
-		"version": "4.3.2",
-		"released": "2026-11-13T04:25:57Z",
-		"updated": "2026-11-23T06:23:58Z",
+		"version": "4.3.3",
+		"released": "2026-12-06T22:06:48Z",
+		"updated": "2026-12-28T08:12:39Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://get.helm.sh/helm-v4.3.2-darwin-arm64.tar.gz",
+				"url": "https://get.helm.sh/helm-v4.3.3-darwin-arm64.tar.gz",
 				"extract": "darwin-arm64/helm",
 				"digests": {
-					"asset": "sha256:6f3421de3a8cc2ac578c8cfb33b8edde290dde2871bc1bab12e24f2e5caeaa90",
-					"binary": "sha256:090e6b29ce89a1eb5cbb60925d66b9c8fa43dd2f7c14bcf64f6bdc9331295e5a"
+					"asset": "sha256:f9159afca8952e25e7fd4f9b74b07cb402b11a6c38c5366f930cfd2ef27f5462",
+					"binary": "sha256:d8bc86d729fd64376d03108d6af581beae2b77d579fa5d849b3043ac5f149405"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://get.helm.sh/helm-v4.3.2-linux-arm64.tar.gz",
+				"url": "https://get.helm.sh/helm-v4.3.3-linux-arm64.tar.gz",
 				"extract": "linux-arm64/helm",
 				"digests": {
-					"asset": "sha256:df31cb61680ef728f82c770e5280dd565617bee6b039d37e85c677288be4bbb0",
-					"binary": "sha256:0a070741409d3ec702ae2732f15d2e148984fd48b9b5287b5143781f414e231f"
+					"asset": "sha256:4df87b2eb63600185b960efb3eb16524e4cc50a0165555943639fae4ca462637",
+					"binary": "sha256:a75b5d2deddfc9219d80b2e56c224216843d8137ba4e005862072d2c51ba12bb"
 				}
 			},
 			"linux/x64": {
-				"url": "https://get.helm.sh/helm-v4.3.2-linux-amd64.tar.gz",
+				"url": "https://get.helm.sh/helm-v4.3.3-linux-amd64.tar.gz",
 				"extract": "linux-amd64/helm",
 				"digests": {
-					"asset": "sha256:d1c0278d46beab79582d7e50f5b3dc206944ba8e577cde618513fd07daa53983",
-					"binary": "sha256:876242ea89b1fc07692e179d9abdc47028979fb64b20d85448e85193c8b04931"
+					"asset": "sha256:6cdf79e68da335e67f615c89c9ff090ff4733dbfef5ee8fd5f93ffbdd7460656",
+					"binary": "sha256:aa3a2a5e06dce2711845f61255956373a7360ab3ce4f961e164d15d4e5485d5a"
 				}
 			}
 		},
 		"postInstall": ["helm", "version"]
 	},
 	helmfile: {
-		"version": "1.8.6",
-		"released": "2026-11-28T03:54:43Z",
-		"updated": "2026-12-07T06:39:41Z",
+		"version": "1.9.0",
+		"released": "2026-12-11T10:23:21Z",
+		"updated": "2026-12-28T08:12:36Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/helmfile/helmfile/releases/download/v1.8.6/helmfile_1.8.6_darwin_arm64.tar.gz",
+				"url": "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_darwin_arm64.tar.gz",
 				"extract": "helmfile",
 				"digests": {
-					"asset": "sha256:1f36688ab92407f2eaf0fdd2f2daeefadc202d62790e56f629c833c794c751e8",
-					"binary": "sha256:670ffa06c3ab9aacbb11a00e6557efc3229e89ef99e9f4f50b8445cb93faa78c"
+					"asset": "sha256:eee45bd3013589dbb2fcff023644e95e9337c16cab5677ab506838a5444cec69",
+					"binary": "sha256:3c88c33d45e84618e833ac61752e76d1d7cfc4c93c1d4fe38595a4c4e65bf806"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/helmfile/helmfile/releases/download/v1.8.6/helmfile_1.8.6_linux_arm64.tar.gz",
+				"url": "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_arm64.tar.gz",
 				"extract": "helmfile",
 				"digests": {
-					"asset": "sha256:99badd01aeff4e0478e925f2d10c3307a4e9ce0630033c4a77629bdcaf27760d",
-					"binary": "sha256:d7e0bfd6fe54fd88d38717ed7e0e02b7cfb77ae7178a4529b6312223ce0164b5"
+					"asset": "sha256:4cc00f45bfab617804d442c157e9c1cf302ec762508316d2108e501717390aec",
+					"binary": "sha256:f4c491e766ad08211a044374f690e8a119d1be16d4074e397736db7683eeef29"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/helmfile/helmfile/releases/download/v1.8.6/helmfile_1.8.6_linux_amd64.tar.gz",
+				"url": "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_amd64.tar.gz",
 				"extract": "helmfile",
 				"digests": {
-					"asset": "sha256:2018c1c2a9a5f113f298565ad65199bde2a9c8f9b417a5237d998e55a8fd157b",
-					"binary": "sha256:692a1ccdfc7511eb9eec291836d3ebfc1e1045bb1752f1390e55507312cb72c9"
+					"asset": "sha256:8508bb7791ec5e934810f41f5d4919677819723499153245d182294c103ba563",
+					"binary": "sha256:17f93e2012fe7d4a108503bd6938c7588722ab02aa0589291d31607d50bf1d83"
 				}
 			}
 		},
 		"postInstall": ["helmfile", "--version"]
 	},
 	just: {
-		"version": "1.59.0",
-		"released": "2026-10-15T06:39:17Z",
-		"updated": "2026-10-26T06:55:37Z",
+		"version": "1.60.0",
+		"released": "2026-12-20T03:36:44Z",
+		"updated": "2026-12-28T08:12:35Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-apple-darwin.tar.gz",
+				"url": "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-apple-darwin.tar.gz",
 				"extract": "just",
 				"digests": {
-					"asset": "sha256:6574cea774ed4cae12e24b6aa11857de33e80dab4667cf628fd5840df96a2a9d",
-					"binary": "sha256:dd760b653ab24afb6e11bb4c2de423f75085d2eea751f8e1d51058074052ecdd"
+					"asset": "sha256:e106705404a9d8a6309378437503bc32d5e81c60afb194996ea8079f0936debd",
+					"binary": "sha256:6eff20855a9dc31f4a702ca125805303cc6ddb700d3f4854f6e2c34340d0f212"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-unknown-linux-musl.tar.gz",
+				"url": "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-unknown-linux-musl.tar.gz",
 				"extract": "just",
 				"digests": {
-					"asset": "sha256:23871b1702bfd550fb5f901778fd4290ecf2ee034a45a889fbe96d89b188086d",
-					"binary": "sha256:c6a42651abc5ea8518aa4054d7236267e4259e9543e5ae65051bbcc6aa462cff"
+					"asset": "sha256:0f87f3faa0b6de4316e75e599543d9011476299702015191ad085870466125ca",
+					"binary": "sha256:b4b00fff47eb4e067569ca8eca6111cf3ebe81d2949542628cdd2ff6ac39dbc4"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-unknown-linux-musl.tar.gz",
+				"url": "https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-unknown-linux-musl.tar.gz",
 				"extract": "just",
 				"digests": {
-					"asset": "sha256:409044617b6f06517c1035e55ca38c8c856ff8b650e41bc2aa1ef82d5903a23e",
-					"binary": "sha256:50cd9b4a47c26a2570a0cca1bf86a106290b1cd35b131630696f63b9fbd1400d"
+					"asset": "sha256:c8f0c3c43a4ad4061857a491dce23427f2828f24cff2ebb6dd8d8024ba79a131",
+					"binary": "sha256:ac08ccfbe85ec5098c9b0c2e303755993ceae1e869430728a4ac78c1170f32da"
 				}
 			}
 		},
@@ -19518,29 +19518,29 @@ var toolbox_default = {
 		"postInstall": ["kind", "version"]
 	},
 	kubectl: {
-		"version": "1.37.3",
-		"released": "2026-11-25T10:39:40Z",
-		"updated": "2026-11-30T13:55:19Z",
+		"version": "1.38.0",
+		"released": "2026-12-16T13:24:43Z",
+		"updated": "2026-12-28T08:12:35Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://dl.k8s.io/release/v1.37.3/bin/darwin/arm64/kubectl",
+				"url": "https://dl.k8s.io/release/v1.38.0/bin/darwin/arm64/kubectl",
 				"digests": {
-					"asset": "sha256:7ac1234e7731e902e5ab2153e2ed29bbe7abddd7b0be5ffd94afb7df47da8f27",
-					"binary": "sha256:7ac1234e7731e902e5ab2153e2ed29bbe7abddd7b0be5ffd94afb7df47da8f27"
+					"asset": "sha256:6a684d35df8804a63611144380b918cbcc0874a316f0c41917fbb1c167b2b978",
+					"binary": "sha256:6a684d35df8804a63611144380b918cbcc0874a316f0c41917fbb1c167b2b978"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://dl.k8s.io/release/v1.37.3/bin/linux/arm64/kubectl",
+				"url": "https://dl.k8s.io/release/v1.38.0/bin/linux/arm64/kubectl",
 				"digests": {
-					"asset": "sha256:da160b41491cc5c5e575d78bb665810fb900f70fad666d834094b24ec56d304f",
-					"binary": "sha256:da160b41491cc5c5e575d78bb665810fb900f70fad666d834094b24ec56d304f"
+					"asset": "sha256:221b7e17e75568a6b65f8c73e8c2db5392784c0083328b83e9c80e603817eee0",
+					"binary": "sha256:221b7e17e75568a6b65f8c73e8c2db5392784c0083328b83e9c80e603817eee0"
 				}
 			},
 			"linux/x64": {
-				"url": "https://dl.k8s.io/release/v1.37.3/bin/linux/amd64/kubectl",
+				"url": "https://dl.k8s.io/release/v1.38.0/bin/linux/amd64/kubectl",
 				"digests": {
-					"asset": "sha256:9a1b55af2795b25dd288dbef62387db9b5530087ab918d28c6ad067f2e3cb07c",
-					"binary": "sha256:9a1b55af2795b25dd288dbef62387db9b5530087ab918d28c6ad067f2e3cb07c"
+					"asset": "sha256:1926169e7cc6b4db41157ea544fb523ef2bf610602d2685839e5628fea9c6cdd",
+					"binary": "sha256:1926169e7cc6b4db41157ea544fb523ef2bf610602d2685839e5628fea9c6cdd"
 				}
 			}
 		},
@@ -19551,64 +19551,64 @@ var toolbox_default = {
 		]
 	},
 	oras: {
-		"version": "1.4.0",
-		"released": "2026-11-17T14:43:39Z",
-		"updated": "2026-11-23T06:23:57Z",
+		"version": "1.5.0",
+		"released": "2026-12-16T12:30:35Z",
+		"updated": "2026-12-28T08:12:36Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_darwin_arm64.tar.gz",
+				"url": "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_darwin_arm64.tar.gz",
 				"extract": "oras",
 				"digests": {
-					"asset": "sha256:0a7f499bb28793a97bd0939de8654607e753ff6082fd72697a700868b9cdab53",
-					"binary": "sha256:806f5810b65ee9f134bde7c53946fa7fe47359e79b70aaf73dbb0cf5e3509176"
+					"asset": "sha256:a863b01fcd45366c9eb203a4a3665675d23201ea50c86c180cfcd66c25d00360",
+					"binary": "sha256:5c4e5e1135cc823c61718c5b6111de98894b613dbd2133d76455666521799cfa"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_linux_arm64.tar.gz",
+				"url": "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_linux_arm64.tar.gz",
 				"extract": "oras",
 				"digests": {
-					"asset": "sha256:0791fc200831563e498638d30e8ee8aac20ad1da2610760120fe3f770e12a8a4",
-					"binary": "sha256:17ecd52b18b3ebd3afb07e24229c3fd8b8ca0110f9c460878750a42e45f4241e"
+					"asset": "sha256:26a0cc897d9237b828c997b767d096798cdb46184183e20765d623edaf3eba95",
+					"binary": "sha256:9786eddc95cc049b74cf908fe8dba03ba1b7218fe036b8c78eb9a601f280e56c"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/oras-project/oras/releases/download/v1.4.0/oras_1.4.0_linux_amd64.tar.gz",
+				"url": "https://github.com/oras-project/oras/releases/download/v1.5.0/oras_1.5.0_linux_amd64.tar.gz",
 				"extract": "oras",
 				"digests": {
-					"asset": "sha256:d8e1dce2fd8ce996f1d901845b688eb0cf505a6082897606f053825bb47935d1",
-					"binary": "sha256:d1aea546c0f929151358925ff7b9693ea9c5ec9c13881ce13bcc71484a561ecd"
+					"asset": "sha256:a3f9600ede822fa0eacc1160cb27243c1253f62cf2ddada7bebe203c551e6bb6",
+					"binary": "sha256:09e3650b047dc720a34d65151591d61f3993da0443fabf3b87871008a095f864"
 				}
 			}
 		},
 		"postInstall": ["oras", "version"]
 	},
 	protoc: {
-		"version": "36.2",
-		"released": "2026-09-17T15:56:23Z",
-		"updated": "2026-09-28T05:35:33Z",
+		"version": "37.1",
+		"released": "2026-12-18T18:07:19Z",
+		"updated": "2026-12-28T08:12:35Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-osx-aarch_64.zip",
+				"url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protoc-37.1-osx-aarch_64.zip",
 				"extract": "bin/protoc",
 				"digests": {
-					"asset": "sha256:9cd98a532c5c5e0c4161314de0225de27e4c8a323917b6ea7b1b714d3ae23466",
-					"binary": "sha256:765ccb18be73e565bfc3e2ad94e85039ca28f928b3e62b487e51b7b8fdf1dcfb"
+					"asset": "sha256:54960dc0dd71d714d653ec2050bd3f3b0e8393f4c3f174dffc89445e5cee601f",
+					"binary": "sha256:d7a29ae3552b7b3760de52aeb8f51c2c907a74812c87cb240d86bb64ce8fbaf7"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-linux-aarch_64.zip",
+				"url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protoc-37.1-linux-aarch_64.zip",
 				"extract": "bin/protoc",
 				"digests": {
-					"asset": "sha256:8b8f18bd2b30346efbc698dd5a73dd7c805f3ef8380f6dfc95c768f3f1852f6a",
-					"binary": "sha256:cb89a125fd3d6c1ee86ee65a2bcbd7c3ac7c3fab1a806e0c466f162882053cb7"
+					"asset": "sha256:9a7af4dd2e1fbfd72d84cf8c98733198d0aae28966871e57dca5e90236cc7462",
+					"binary": "sha256:b129840895083b9bfab2eaca8f1b49b3927fb98e69f6e76c8b1860477fb045d3"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-linux-x86_64.zip",
+				"url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protoc-37.1-linux-x86_64.zip",
 				"extract": "bin/protoc",
 				"digests": {
-					"asset": "sha256:121f6c7afe1d4d0e3ea6aab9432038599250134cbf4474cb1167d2c7decd4278",
-					"binary": "sha256:f6ee22d65361338459208da8bff801c9ca689741cba9187b34990dd45198f864"
+					"asset": "sha256:46f17ec11a31c78aee697c1e588924b8a3c85d72ffbd10690f6b617a331e4bd8",
+					"binary": "sha256:81ed849a47bbf00636edd51aa447f1d339a1683b61168fe6573abe163b3ce4dc"
 				}
 			}
 		},
@@ -19647,90 +19647,90 @@ var toolbox_default = {
 		"postInstall": ["reimage", "-V"]
 	},
 	rmz: {
-		"version": "3.2.1",
-		"released": "2026-10-04T10:59:59Z",
-		"updated": "2026-10-12T08:23:59Z",
+		"version": "3.3.0",
+		"released": "2026-12-20T03:20:39Z",
+		"updated": "2026-12-28T08:12:32Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/aarch64-apple-darwin-rmz",
+				"url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/aarch64-apple-darwin-rmz",
 				"digests": {
-					"asset": "sha256:da01fabf7169daab1b115175fe816731a76f281291bd084a859e4266eec3970c",
-					"binary": "sha256:da01fabf7169daab1b115175fe816731a76f281291bd084a859e4266eec3970c"
+					"asset": "sha256:39e439f52feeb339a6d15ba7fd33b91b6f104b006454f0dc6c9bdd22b353312a",
+					"binary": "sha256:39e439f52feeb339a6d15ba7fd33b91b6f104b006454f0dc6c9bdd22b353312a"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/aarch64-unknown-linux-gnu-rmz",
+				"url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/aarch64-unknown-linux-gnu-rmz",
 				"digests": {
-					"asset": "sha256:62059f80a71715d6c4197c0729f157a9c1bbe537a5bdfa830397c47b3ae1ed74",
-					"binary": "sha256:62059f80a71715d6c4197c0729f157a9c1bbe537a5bdfa830397c47b3ae1ed74"
+					"asset": "sha256:70425301eafc02aca3fcdfe51ca50d5b64df5aa28393186993d738e972b21f1f",
+					"binary": "sha256:70425301eafc02aca3fcdfe51ca50d5b64df5aa28393186993d738e972b21f1f"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/SUPERCILEX/fuc/releases/download/3.2.1/x86_64-unknown-linux-gnu-rmz",
+				"url": "https://github.com/SUPERCILEX/fuc/releases/download/3.3.0/x86_64-unknown-linux-gnu-rmz",
 				"digests": {
-					"asset": "sha256:e2c2c07e731d9422dfe3f14e17e010c6dd5f7a4ad54a9c9bcd141cb8a5ec4fb1",
-					"binary": "sha256:e2c2c07e731d9422dfe3f14e17e010c6dd5f7a4ad54a9c9bcd141cb8a5ec4fb1"
+					"asset": "sha256:2ea77fdbf1b13cef795413e400634d8f47bc45cd8d1a2377516c3697544599c1",
+					"binary": "sha256:2ea77fdbf1b13cef795413e400634d8f47bc45cd8d1a2377516c3697544599c1"
 				}
 			}
 		},
 		"postInstall": ["rmz", "--version"]
 	},
 	shellcheck: {
-		"version": "0.11.0",
-		"released": "2025-08-03T23:21:13Z",
-		"updated": "2026-04-23T11:46:19Z",
+		"version": "0.12.0",
+		"released": "2026-12-03T04:34:05Z",
+		"updated": "2026-12-28T08:12:35Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.aarch64.tar.gz",
-				"extract": "shellcheck-v0.11.0/shellcheck",
+				"url": "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.aarch64.tar.gz",
+				"extract": "shellcheck-v0.12.0/shellcheck",
 				"digests": {
-					"asset": "sha256:339b930feb1ea764467013cc1f72d09cd6b869ebf1013296ba9055ab2ffbd26f",
-					"binary": "sha256:61c17246d69f012cd458ae82f244c46023dac75d1b69733ca1cc7d28fb270fd7"
+					"asset": "sha256:c014f7e5f766d68c9ce6f2cd322f8c2b7e531dc7ad7f008b30ec76b6d606a307",
+					"binary": "sha256:ef0bab89fa35e41211ebbca73777ccfec91031cd117dab0b3749d0bef922d034"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.aarch64.tar.gz",
-				"extract": "shellcheck-v0.11.0/shellcheck",
+				"url": "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.aarch64.tar.gz",
+				"extract": "shellcheck-v0.12.0/shellcheck",
 				"digests": {
-					"asset": "sha256:68a8133197a50beb8803f8d42f9908d1af1c5540d4bb05fdfca8c1fa47decefc",
-					"binary": "sha256:127f13925eadd52c341bca0ebaf9ab0dbd78c6468f30a8f262a528bf8de47546"
+					"asset": "sha256:67c620344c90f87fe229844d537bc45499c9e6bb93efeb136d0ccf05b6f51aed",
+					"binary": "sha256:f918f8d475b2442ad93bf4f61c57fd31d115996321ec723cb8c2264a4e3c1327"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.gz",
-				"extract": "shellcheck-v0.11.0/shellcheck",
+				"url": "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.gz",
+				"extract": "shellcheck-v0.12.0/shellcheck",
 				"digests": {
-					"asset": "sha256:b7af85e41cc99489dcc21d66c6d5f3685138f06d34651e6d34b42ec6d54fe6f6",
-					"binary": "sha256:4da528ddb3a4d1b7b24a59d4e16eb2f5fd960f4bd9a3708a15baddbdf1d5a55b"
+					"asset": "sha256:11b3672390576d2dc9d7172d52d51a90f917100b07e0f840a1a96bcc6bc9294e",
+					"binary": "sha256:2e1c33d3178d2638978618a20bdb9d0dc099899d2570d91a6f5cc37224aece46"
 				}
 			}
 		},
 		"postInstall": ["shellcheck", "--version"]
 	},
 	skaffold: {
-		"version": "2.25.0",
-		"released": "2026-09-16T17:33:43Z",
-		"updated": "2026-09-28T05:35:29Z",
+		"version": "2.26.0",
+		"released": "2026-12-11T15:35:11Z",
+		"updated": "2026-12-28T08:12:35Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://storage.googleapis.com/skaffold/releases/v2.25.0/skaffold-darwin-arm64",
+				"url": "https://storage.googleapis.com/skaffold/releases/v2.26.0/skaffold-darwin-arm64",
 				"digests": {
-					"asset": "sha256:9adda767c94806827bcb22f2f7a9077bbde6b481331e891f9a7191e2f225dd27",
-					"binary": "sha256:9adda767c94806827bcb22f2f7a9077bbde6b481331e891f9a7191e2f225dd27"
+					"asset": "sha256:b366eceeee29646c92949a5609461360cce25b6c1ec99e0a2100d38e2e4fb743",
+					"binary": "sha256:b366eceeee29646c92949a5609461360cce25b6c1ec99e0a2100d38e2e4fb743"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://storage.googleapis.com/skaffold/releases/v2.25.0/skaffold-linux-arm64",
+				"url": "https://storage.googleapis.com/skaffold/releases/v2.26.0/skaffold-linux-arm64",
 				"digests": {
-					"asset": "sha256:416f5fed2009c2b4adc62ae887ee5fc19ff08cc8a0250b81d8682d55626a75fd",
-					"binary": "sha256:416f5fed2009c2b4adc62ae887ee5fc19ff08cc8a0250b81d8682d55626a75fd"
+					"asset": "sha256:3c5cef74dc734cef7571123d15dab354fa903616ef2af38f451165e885ad942d",
+					"binary": "sha256:3c5cef74dc734cef7571123d15dab354fa903616ef2af38f451165e885ad942d"
 				}
 			},
 			"linux/x64": {
-				"url": "https://storage.googleapis.com/skaffold/releases/v2.25.0/skaffold-linux-amd64",
+				"url": "https://storage.googleapis.com/skaffold/releases/v2.26.0/skaffold-linux-amd64",
 				"digests": {
-					"asset": "sha256:42b9e2e3246c19b78fcc53dd60cc7ded1da8704293886b909a2a02b9bef34d20",
-					"binary": "sha256:42b9e2e3246c19b78fcc53dd60cc7ded1da8704293886b909a2a02b9bef34d20"
+					"asset": "sha256:29ddc9e660d7a244ed8e896391720c0c9ffb30c8a388df0714ff868f58597f8e",
+					"binary": "sha256:29ddc9e660d7a244ed8e896391720c0c9ffb30c8a388df0714ff868f58597f8e"
 				}
 			}
 		},
@@ -19769,125 +19769,125 @@ var toolbox_default = {
 		"postInstall": ["stern", "--version"]
 	},
 	syft: {
-		"version": "1.57.2",
-		"released": "2026-11-16T19:59:11Z",
-		"updated": "2026-11-23T06:23:57Z",
+		"version": "1.58.0",
+		"released": "2026-12-16T19:32:37Z",
+		"updated": "2026-12-28T08:12:36Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_darwin_arm64.tar.gz",
+				"url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_darwin_arm64.tar.gz",
 				"extract": "syft",
 				"digests": {
-					"asset": "sha256:38afbcc03a9d9afac2d7572432fd2c435e051e03930582ea90f4710ffb515224",
-					"binary": "sha256:a55d46242c69903c31c10fdceb4579a9f712280b6994001949f8ef634558a99f"
+					"asset": "sha256:24818be31c9473ad791e80802412e0942da8a2747facb53432b0c3053a699053",
+					"binary": "sha256:d7b824a5dcd4eba120de94fa025c1322c128a3e39882562295d89ab946cc44a4"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_arm64.tar.gz",
+				"url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_arm64.tar.gz",
 				"extract": "syft",
 				"digests": {
-					"asset": "sha256:8efe605309c98798e1ee0cffdcf8c05ca26819b4cd44c0b03650f1e963e9bdb6",
-					"binary": "sha256:2bbe674996bbe831dcc68fa50b0c5e68acd728c5d9da7cc68d88713a9ef6b748"
+					"asset": "sha256:3d9c44f7ce58599d3bd81461dfec1db79d0df5590485376831b079896448b1e2",
+					"binary": "sha256:de4c5f625db5a4f4a0a097aab15cedcafa8924a3fdeff8594411d6f31f304161"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/anchore/syft/releases/download/v1.57.2/syft_1.57.2_linux_amd64.tar.gz",
+				"url": "https://github.com/anchore/syft/releases/download/v1.58.0/syft_1.58.0_linux_amd64.tar.gz",
 				"extract": "syft",
 				"digests": {
-					"asset": "sha256:ad92bd3ec1b94a3df01d4d0aec199afa9c42b72e86da436ff5f837914d32706b",
-					"binary": "sha256:17cc40c1e40dbfdeb8c84b6d9928909bceb793f22e8a8023ef408625f1d96ec5"
+					"asset": "sha256:8bf6b1b9f1cd0b9eaca595f8f4b45f5d2815850a5b0f78d31fac0023772d24e8",
+					"binary": "sha256:13015b73402eaea5fb8eb3d681b8f7e687a1eb430d9a29e98cdb53c5d47affbc"
 				}
 			}
 		},
 		"postInstall": ["syft", "--version"]
 	},
 	telepresence: {
-		"version": "2.34.1",
-		"released": "2026-12-01T20:52:44Z",
-		"updated": "2026-12-07T06:39:40Z",
+		"version": "2.35.0",
+		"released": "2026-12-17T21:50:52Z",
+		"updated": "2026-12-28T08:12:32Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-darwin-arm64",
+				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-darwin-arm64",
 				"digests": {
-					"asset": "sha256:d5c1c22065d7ea189b3d2b4016aeea5f6a45daa597672c4708e31bb415b06933",
-					"binary": "sha256:d5c1c22065d7ea189b3d2b4016aeea5f6a45daa597672c4708e31bb415b06933"
+					"asset": "sha256:adf654b2c8102a3350f7b05542c5e9bc77abbaa1baedebf0ca97b5ebe611981c",
+					"binary": "sha256:adf654b2c8102a3350f7b05542c5e9bc77abbaa1baedebf0ca97b5ebe611981c"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-arm64",
+				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-linux-arm64",
 				"digests": {
-					"asset": "sha256:54462fde066cff7faaeb14c170a18a82210cd7763baab044ed7ad0c6f5b0455c",
-					"binary": "sha256:54462fde066cff7faaeb14c170a18a82210cd7763baab044ed7ad0c6f5b0455c"
+					"asset": "sha256:6df41531a85def1ea6c8b21f818b2206ad8ac2798949a3c322be676d4d595a01",
+					"binary": "sha256:6df41531a85def1ea6c8b21f818b2206ad8ac2798949a3c322be676d4d595a01"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-amd64",
+				"url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-linux-amd64",
 				"digests": {
-					"asset": "sha256:e5b893bda2387a654e0658400483744b064e3bdd80d8053ca6034511945a3868",
-					"binary": "sha256:e5b893bda2387a654e0658400483744b064e3bdd80d8053ca6034511945a3868"
+					"asset": "sha256:6d85659f8bb3b667c515494aa691ff254e6fedbd350a5e6abbc40df72d7df6cc",
+					"binary": "sha256:6d85659f8bb3b667c515494aa691ff254e6fedbd350a5e6abbc40df72d7df6cc"
 				}
 			}
 		},
 		"postInstall": ["telepresence", "version"]
 	},
 	terraform: {
-		"version": "1.17.2",
-		"released": "2026-11-11T10:30:35Z",
-		"updated": "2026-11-23T06:23:55Z",
+		"version": "1.17.3",
+		"released": "2026-12-02T12:53:23Z",
+		"updated": "2026-12-28T08:12:36Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_darwin_arm64.zip",
+				"url": "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_darwin_arm64.zip",
 				"extract": "terraform",
 				"digests": {
-					"asset": "sha256:da0c7ef278a911347862758e7573a5907365e66485c2637cf5c217c5e227992e",
-					"binary": "sha256:eeaa5652e0ccb6426360655725d3bafe8bbc2081fb42b2cd531733588039b347"
+					"asset": "sha256:1ec818694f4905a016f34daf131ea6e8a058d1c8fb031eca3b63a19d1f22d184",
+					"binary": "sha256:a437845d98726def00fbd437c074ff367f8ca53b7cc62c55dca9282e162a729e"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_linux_arm64.zip",
+				"url": "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_linux_arm64.zip",
 				"extract": "terraform",
 				"digests": {
-					"asset": "sha256:858e08c181a76b6b223e8c767a8e983922eebe2d062db949a2de66ce040c368c",
-					"binary": "sha256:d54e1202dac657f53fa5982c3481e6f001fafce7ee505dfaf3466d5e934f44e1"
+					"asset": "sha256:f776c79bfd8ab9c2ddef36a2a2c27b8b44f9cd0ab56f7e6ce1e39e5884a985db",
+					"binary": "sha256:a94a4c45b78f031e717f295f713f7dc6abf896de20efaca609f9562439f7a6fe"
 				}
 			},
 			"linux/x64": {
-				"url": "https://releases.hashicorp.com/terraform/1.17.2/terraform_1.17.2_linux_amd64.zip",
+				"url": "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_linux_amd64.zip",
 				"extract": "terraform",
 				"digests": {
-					"asset": "sha256:e6f16b2f0b137ee5729caa8c4e79a3bae4ee261acd198a1fcfa8584a6296605b",
-					"binary": "sha256:dbfef0be43ba2117481be510d3b83a2d8cdfa6ae7ec69c5aeb04b3947956ff7e"
+					"asset": "sha256:c020da3e2b9e6ab1484119034bfe4233aa2b1669fc10e2455edded020ccd0510",
+					"binary": "sha256:1adb12a74e822f9e41db5716c1b07e361bd488aaf984d5bb6b315ec07b2b7525"
 				}
 			}
 		},
 		"postInstall": ["terraform", "version"]
 	},
 	vals: {
-		"version": "0.52.0",
-		"released": "2026-12-02T00:26:50Z",
-		"updated": "2026-12-07T06:39:41Z",
+		"version": "0.54.0",
+		"released": "2026-12-20T01:17:18Z",
+		"updated": "2026-12-28T08:12:36Z",
 		"downloads": {
 			"darwin/arm64": {
-				"url": "https://github.com/helmfile/vals/releases/download/v0.52.0/vals_0.52.0_darwin_arm64.tar.gz",
+				"url": "https://github.com/helmfile/vals/releases/download/v0.54.0/vals_0.54.0_darwin_arm64.tar.gz",
 				"extract": "vals",
 				"digests": {
-					"asset": "sha256:64ab31b3c59290431006500aa36f5a0cb458cf3b82858cc9f0e68db42c7a1cae",
-					"binary": "sha256:c4405f4542188f2f0c810e4b78ba78b297ea28cee4f1d2b203f42267c4aa5324"
+					"asset": "sha256:a4178e59c46e2ee7c0255c05b2c9c34514544512d8ebbdd8df1b01ab8f033430",
+					"binary": "sha256:eaeb9631989299c8a335812c59eeb01a4a67c1724cedde6f7e1f93f2b6a9473c"
 				}
 			},
 			"linux/arm64": {
-				"url": "https://github.com/helmfile/vals/releases/download/v0.52.0/vals_0.52.0_linux_arm64.tar.gz",
+				"url": "https://github.com/helmfile/vals/releases/download/v0.54.0/vals_0.54.0_linux_arm64.tar.gz",
 				"extract": "vals",
 				"digests": {
-					"asset": "sha256:cc64861d437a070559df14d089e5fc81000934c574dabb74fcaffb077fdf6bdd",
-					"binary": "sha256:d44648fc890c695037635296647306e3786979a55a3aef28a844c5c87ccd4ebc"
+					"asset": "sha256:f8417d86d5550e6d4eed1d255e482c8c06662089c621d3d6cce6b1ba9d05f618",
+					"binary": "sha256:2359187a1717109f0d0aef03ebbfab14c2ad909637f26001017ed22bfbcdeb9d"
 				}
 			},
 			"linux/x64": {
-				"url": "https://github.com/helmfile/vals/releases/download/v0.52.0/vals_0.52.0_linux_amd64.tar.gz",
+				"url": "https://github.com/helmfile/vals/releases/download/v0.54.0/vals_0.54.0_linux_amd64.tar.gz",
 				"extract": "vals",
 				"digests": {
-					"asset": "sha256:43ad63875a598a4a3ecb1b3eec6d1cda994a966e665f12ffb6a8bb39df390ee2",
-					"binary": "sha256:a9b9ecbead5b9150abb0a4f2e1bf515d11c27df87c23ebdfcca8c049a6b853b6"
+					"asset": "sha256:432922b1d72ede53d458e67ec6b60027f2845b5337606d8d2e27b7d8609c8c90",
+					"binary": "sha256:a88dfc4ceae535e7438885ceaee86b7fd920ab2a434ed0b4258396f7df257943"
 				}
 			}
 		},
